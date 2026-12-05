@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240" role="img" aria-labelledby="title desc">
+<title id="title">In development: unannounced PC project</title>
+<desc id="desc">ILAI Studios is working on an unannounced game for PC.</desc>
+<defs><clipPath id="frame"><rect width="1280" height="240" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1280" height="240" fill="#273b36"/></g>
+<text x="80" y="98" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="800" letter-spacing="5" fill="#b7dbcf">PC · IN DEVELOPMENT</text>
+<text x="76" y="166" font-family="'Arial Black', 'Arial Bold', Arial, Helvetica, sans-serif" font-weight="900" font-size="58" letter-spacing="-3" fill="#f8efdf">Unannounced project</text>
+<g transform="translate(980 128) rotate(-10)">
+  <rect x="-30" y="-30" width="74" height="74" rx="13.32" fill="#1c2c28"/>
+  <rect x="-37" y="-37" width="74" height="74" rx="13.32" fill="#30483f" stroke="#66867a" stroke-width="2"/>
+</g>
+<g transform="translate(1076 104) rotate(8)">
+  <rect x="-23" y="-23" width="60" height="60" rx="10.799999999999999" fill="#1c2c28"/>
+  <rect x="-30" y="-30" width="60" height="60" rx="10.799999999999999" fill="#30483f" stroke="#66867a" stroke-width="2"/>
+</g>
+<g transform="translate(1160 140) rotate(-4)">
+  <rect x="-35" y="-35" width="84" height="84" rx="15.12" fill="#1c2c28"/>
+  <rect x="-42" y="-42" width="84" height="84" rx="15.12" fill="#30483f" stroke="#66867a" stroke-width="2"/>
+</g>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="220" viewBox="0 0 1280 220" role="img" aria-labelledby="title desc">
+<title id="title">Say hello: studios@ilaisec.com</title>
+<desc id="desc">Contact ILAI Studios at studios@ilaisec.com for player feedback, press or collaborations.</desc>
+<defs><clipPath id="frame"><rect width="1280" height="220" rx="20"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1280" height="220" fill="#ff8b29"/><rect y="208" width="1280" height="12" fill="#211d18"/></g>
+<text x="76" y="132" font-family="'Arial Black', 'Arial Bold', Arial, Helvetica, sans-serif" font-weight="900" font-size="70" letter-spacing="-4" fill="#211d18">Say hello.</text>
+<text x="1200" y="112" text-anchor="end" font-family="'Arial Black', 'Arial Bold', Arial, Helvetica, sans-serif" font-weight="900" font-size="40" letter-spacing="-2" fill="#211d18" text-decoration="underline">studios@ilaisec.com</text>
+<text x="1200" y="164" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="600" fill="#3b2a17">Player feedback, press and collaborations</text>
+</svg>
